@@ -1,0 +1,1 @@
+Here description about DB design and its schema
