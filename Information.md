@@ -1,0 +1,1 @@
+Here everyone get the whole description about school and the whole features and address and space, area where it is
