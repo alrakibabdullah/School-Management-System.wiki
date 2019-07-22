@@ -1,0 +1,1 @@
+![School Management System(ER Diagram)](School Management System)
